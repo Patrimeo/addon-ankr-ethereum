@@ -1,0 +1,46 @@
+{
+    "name": "patrimeo/addon-ankr-ethereum",
+    "description": "Ankr Ethereum transactions for Patrimeo",
+    "version": "0.0.1",
+    "type": "library",
+    "keywords": [
+        "Patrimeo",
+        "Ankr",
+        "Ethereum"
+    ],
+    "homepage": "https://github.com/Patrimeo/addon-ankr-ethereum",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Patrimeo",
+            "email": "contact@patrimeo.org",
+            "role": "Developer"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Patrimeo\\AddonAnkrEthereum\\AnkrEthereumServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.4",
+        "illuminate/http": "^11.0||^12.0",
+        "filament/filament": "^4.0",
+        "patrimeo/contracts": "^0.0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Patrimeo\\AddonAnkrEthereum\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../contracts"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
